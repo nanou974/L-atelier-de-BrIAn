@@ -1,10 +1,10 @@
 {
- "now": 1797550140.644278,
- "heure": "00:29:00",
+ "now": 1797550440.552048,
+ "heure": "00:34:00",
  "moteur": {
   "etat": "en pause",
   "activite": "Iconographe : passage continu",
-  "battement_s": 0
+  "battement_s": 3
  },
  "modele": {
   "ok": true,
@@ -391,22 +391,22 @@
   {
    "cle": "eclaireur",
    "nom": "Éclaireur",
-   "poste": "images",
+   "poste": "script",
    "poste_prefere": "idee",
    "etat": "actif",
-   "dernier": "[poste Images, ronde de contrôle] ronde : 16 miniatures notées, meilleure : contour-crafting",
-   "passages": 24951,
-   "dernier_a": "18/12 00:28"
+   "dernier": "[poste Écriture du script, ronde de contrôle] ronde : 0 script(s) relu(s), aucun défaut",
+   "passages": 24954,
+   "dernier_a": "18/12 00:33"
   },
   {
    "cle": "archiviste",
    "nom": "Archiviste",
-   "poste": "script",
+   "poste": "images",
    "poste_prefere": "recherche",
    "etat": "actif",
-   "dernier": "[poste Écriture du script, ronde de contrôle] ronde : 0 accroche(s) analysée(s), aucune faiblesse",
-   "passages": 24615,
-   "dernier_a": "18/12 00:28"
+   "dernier": "[poste Images, ronde de contrôle] ronde : 16 miniatures notées, meilleure : contour-crafting",
+   "passages": 24617,
+   "dernier_a": "18/12 00:33"
   },
   {
    "cle": "plume",
@@ -414,26 +414,26 @@
    "poste": "publication",
    "poste_prefere": "script",
    "etat": "actif",
-   "dernier": "[poste Écriture du script, avec Archiviste] ronde : 0 script(s) relu(s), aucun défaut",
-   "passages": 16660,
-   "dernier_a": "18/12 00:22"
+   "dernier": "[poste Écriture du script, avec Éclaireur, Accroche] ronde : 0 script(s) relu(s), aucun défaut",
+   "passages": 16661,
+   "dernier_a": "18/12 00:30"
   },
   {
    "cle": "iconographe",
    "nom": "Iconographe",
-   "poste": "images",
+   "poste": "publication",
    "poste_prefere": "images",
    "etat": "actif",
-   "dernier": "[poste Images, avec Miniaturiste] ronde : 16 miniatures notées, meilleure : contour-crafting",
-   "passages": 15887,
-   "dernier_a": "18/12 00:27"
+   "dernier": "[poste Images] ronde : 16 miniatures notées, meilleure : contour-crafting",
+   "passages": 15889,
+   "dernier_a": "18/12 00:32"
   },
   {
    "cle": "analyste",
    "nom": "Analyste",
    "poste": "publication",
    "poste_prefere": "publication",
-   "etat": "actif",
+   "etat": "veille",
    "dernier": "[poste Trouver une idée] 29 titres lus, 0 idées retenues",
    "passages": 3570,
    "dernier_a": "18/12 00:22"
@@ -445,8 +445,8 @@
    "poste_prefere": "idee",
    "etat": "actif",
    "dernier": "[poste Images, ronde de contrôle] ronde : 16 miniatures notées, meilleure : contour-crafting",
-   "passages": 23189,
-   "dernier_a": "18/12 00:27"
+   "passages": 23191,
+   "dernier_a": "18/12 00:32"
   },
   {
    "cle": "accroche",
@@ -455,15 +455,15 @@
    "poste_prefere": "script",
    "etat": "actif",
    "dernier": "[poste Écriture du script, avec Archiviste] ronde : 0 accroche(s) analysée(s), aucune faiblesse",
-   "passages": 12521,
-   "dernier_a": "18/12 00:24"
+   "passages": 12522,
+   "dernier_a": "18/12 00:29"
   },
   {
    "cle": "miniaturiste",
    "nom": "Miniaturiste",
    "poste": "publication",
    "poste_prefere": "images",
-   "etat": "actif",
+   "etat": "veille",
    "dernier": "[poste Images, avec Iconographe] ronde : 16 miniatures notées, meilleure : contour-crafting",
    "passages": 12717,
    "dernier_a": "18/12 00:25"
@@ -561,37 +561,37 @@
  "nb_publiees": 18,
  "notifications": [
   {
-   "ts": "2026-12-18T00:29:00",
+   "ts": "2026-12-18T00:33:57",
    "type": "alerte",
    "texte": "Échec : Plume : passage continu",
    "url": null
   },
   {
-   "ts": "2026-12-18T00:28:44",
+   "ts": "2026-12-18T00:33:42",
    "type": "alerte",
    "texte": "Échec : Analyste : passage continu",
    "url": null
   },
   {
-   "ts": "2026-12-18T00:27:52",
+   "ts": "2026-12-18T00:32:50",
    "type": "alerte",
    "texte": "Échec : Programmateur : passage continu",
    "url": null
   },
   {
-   "ts": "2026-12-18T00:27:47",
+   "ts": "2026-12-18T00:32:45",
    "type": "alerte",
    "texte": "Échec : Référenceur : passage continu",
    "url": null
   },
   {
-   "ts": "2026-12-18T00:27:42",
+   "ts": "2026-12-18T00:32:39",
    "type": "alerte",
    "texte": "Échec : Miniaturiste : passage continu",
    "url": null
   },
   {
-   "ts": "2026-12-18T00:27:37",
+   "ts": "2026-12-18T00:32:34",
    "type": "alerte",
    "texte": "Échec : Accroche : passage continu",
    "url": null
