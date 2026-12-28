@@ -1,10 +1,10 @@
 {
- "now": 1798423740.5659902,
- "heure": "03:09:00",
+ "now": 1798424040.6173656,
+ "heure": "03:14:00",
  "moteur": {
   "etat": "en pause",
-  "activite": "Accroche : passage continu",
-  "battement_s": 0
+  "activite": "Miniaturiste : passage continu",
+  "battement_s": 1
  },
  "modele": {
   "ok": true,
@@ -393,7 +393,7 @@
    "nom": "Éclaireur",
    "poste": "publication",
    "poste_prefere": "idee",
-   "etat": "actif",
+   "etat": "veille",
    "dernier": "[poste Publication YouTube, ronde de contrôle] ronde : 18 fiches vérifiées, 18 avec remarques",
    "passages": 29759,
    "dernier_a": "28/12 03:02"
@@ -401,12 +401,12 @@
   {
    "cle": "archiviste",
    "nom": "Archiviste",
-   "poste": "images",
+   "poste": "publication",
    "poste_prefere": "recherche",
    "etat": "actif",
-   "dernier": "[poste Images, ronde de contrôle] ronde : 16 miniatures notées, meilleure : contour-crafting",
-   "passages": 29430,
-   "dernier_a": "28/12 03:08"
+   "dernier": "[poste Publication YouTube, ronde de contrôle] ronde : 0 publications programmées, calendrier sain",
+   "passages": 29432,
+   "dernier_a": "28/12 03:13"
   },
   {
    "cle": "plume",
@@ -415,15 +415,15 @@
    "poste_prefere": "script",
    "etat": "actif",
    "dernier": "[poste Écriture du script] ronde : 0 script(s) relu(s), aucun défaut",
-   "passages": 19683,
-   "dernier_a": "28/12 03:08"
+   "passages": 19685,
+   "dernier_a": "28/12 03:13"
   },
   {
    "cle": "iconographe",
    "nom": "Iconographe",
    "poste": "publication",
    "poste_prefere": "images",
-   "etat": "actif",
+   "etat": "veille",
    "dernier": "[poste Trouver une idée] 28 titres lus, 0 idées retenues",
    "passages": 18787,
    "dernier_a": "28/12 03:05"
@@ -441,19 +441,19 @@
   {
    "cle": "tendances",
    "nom": "Tendances",
-   "poste": "images",
+   "poste": "script",
    "poste_prefere": "idee",
    "etat": "actif",
-   "dernier": "[poste Images, ronde de contrôle] ronde : 16 miniatures notées, meilleure : contour-crafting",
-   "passages": 27914,
-   "dernier_a": "28/12 03:08"
+   "dernier": "[poste Écriture du script, ronde de contrôle] ronde : 0 accroche(s) analysée(s), aucune faiblesse",
+   "passages": 27916,
+   "dernier_a": "28/12 03:13"
   },
   {
    "cle": "accroche",
    "nom": "Accroche",
    "poste": "publication",
    "poste_prefere": "script",
-   "etat": "actif",
+   "etat": "veille",
    "dernier": "[poste Écriture du script] ronde : 0 accroche(s) analysée(s), aucune faiblesse",
    "passages": 15101,
    "dernier_a": "28/12 03:05"
@@ -465,8 +465,8 @@
    "poste_prefere": "images",
    "etat": "actif",
    "dernier": "[poste Images] ronde : 16 miniatures notées, meilleure : contour-crafting",
-   "passages": 15327,
-   "dernier_a": "28/12 03:07"
+   "passages": 15330,
+   "dernier_a": "28/12 03:14"
   },
   {
    "cle": "referenceur",
@@ -561,37 +561,37 @@
  "nb_publiees": 18,
  "notifications": [
   {
-   "ts": "2026-12-28T03:09:00",
+   "ts": "2026-12-28T03:13:59",
    "type": "alerte",
    "texte": "Échec : Accroche : passage continu",
    "url": null
   },
   {
-   "ts": "2026-12-28T03:08:49",
+   "ts": "2026-12-28T03:13:48",
    "type": "alerte",
    "texte": "Échec : Analyste : passage continu",
    "url": null
   },
   {
-   "ts": "2026-12-28T03:08:33",
+   "ts": "2026-12-28T03:13:27",
    "type": "alerte",
    "texte": "Échec : Éclaireur : passage continu",
    "url": null
   },
   {
-   "ts": "2026-12-28T03:08:23",
+   "ts": "2026-12-28T03:13:16",
    "type": "alerte",
    "texte": "Échec : Iconographe : passage continu",
    "url": null
   },
   {
-   "ts": "2026-12-28T03:07:36",
+   "ts": "2026-12-28T03:12:34",
    "type": "alerte",
    "texte": "Échec : Programmateur : passage continu",
    "url": null
   },
   {
-   "ts": "2026-12-28T03:07:30",
+   "ts": "2026-12-28T03:12:29",
    "type": "alerte",
    "texte": "Échec : Référenceur : passage continu",
    "url": null
@@ -712,8 +712,8 @@
   }
  ],
  "compteurs": {
-  "RUNNING": 0,
-  "READY": 2,
+  "RUNNING": 1,
+  "READY": 1,
   "PENDING": 1,
   "DEFERRED": 0,
   "SUCCESS": 1039,
